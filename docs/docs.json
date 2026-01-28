@@ -987,6 +987,7 @@
           "channels/grammy",
           "channels/discord",
           "channels/slack",
+          "channels/mezon",
           "channels/googlechat",
           "channels/mattermost",
           "channels/signal",

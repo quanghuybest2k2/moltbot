@@ -1,0 +1,17 @@
+{
+    "name": "@moltbot/mezon",
+    "version": "2026.1.28-beta.1",
+    "type": "module",
+    "description": "Moltbot Mezon channel plugin",
+    "moltbot": {
+        "extensions": [
+            "./index.ts"
+        ]
+    },
+    "dependencies": {
+        "mezon-sdk": "^2.8.39"
+    },
+    "devDependencies": {
+        "moltbot": "workspace:*"
+    }
+}

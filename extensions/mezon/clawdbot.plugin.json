@@ -1,0 +1,10 @@
+{
+  "id": "mezon",
+  "name": "Mezon",
+  "description": "Mezon chat platform integration",
+  "channels": ["mezon"],
+  "configSchema": {
+    "type": "object",
+    "properties": {}
+  }
+}
